@@ -1,0 +1,2 @@
+# prectise-javascript
+learning porpose 
